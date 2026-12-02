@@ -339,7 +339,7 @@ Hugoは **ビルド時に** Markdownを静的HTMLに変換します。読み取�
 
 **「サーバーを自分で保守しない」のではなく、「サーバーを自分で保守しないかわりに、攻撃者が触れる面が劇的に小さくなる」** —— これが静的サイトの本質的なメリットです。
 
-実際、当ブログは 2026年2月に Blogger から Hugo+Cloudflare Pages へ移行しました（[「Hugo×Cloudflare Pages移行後、検索流入はどう変わった？」](/posts/2026-05-30/hugo-cloudflare-pages-migration/) 参照）。
+実際、当ブログは 2026年2月に Blogger から Hugo+Cloudflare Pages へ移行しました（[「Hugo×Cloudflare Pages移行後、検索流入はどう変わった？」](/posts/hugo-cloudflare-pages-migration-result/) 参照）。
 
 **あのとき「サーバーを手放す」という判断が、ちょうど今回の事件で本当に実りを返しました。** サーバー管理に深入らなくて済む設計は、**「何が起きたときに対応できるか」** を左右します。
 
