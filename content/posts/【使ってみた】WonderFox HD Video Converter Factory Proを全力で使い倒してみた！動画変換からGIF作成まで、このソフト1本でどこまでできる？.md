@@ -56,13 +56,13 @@ slug: "wonderfox-video-converter-review"
 > 🎁 **当ブログ読者様限定の特典**
 > WonderFox社のご厚意により、 **当ブログ専用の割引リンク** をご用意いただきました。
 > 下記リンクからご購入いただくと、**880円割引** が適用されます。
-> 👉 [【当ブログ限定】WonderFox HD Video Converter Factory Pro 880円割引リンク](http://bit.ly/4aHzZ33)
+> 👉 {{< pr-link "【当ブログ限定】WonderFox HD Video Converter Factory Pro 880円割引リンク" "http://bit.ly/4aHzZ33" >}}
 
 
 
-> **公式サイト：** [HD Video Converter Factory Pro](https://www.videoconverterfactory.com/jp/hd-video-converter/)
+> **公式サイト：** {{< pr-link "HD Video Converter Factory Pro" "https://www.videoconverterfactory.com/jp/hd-video-converter/" >}}
 
-https://www.videoconverterfactory.com/jp/hd-video-converter/
+{{< pr-link "https://www.videoconverterfactory.com/jp/hd-video-converter/" >}}
 
 
 ---
@@ -343,13 +343,13 @@ HD Video Converter Factory Proの編集機能では、以下のような基本�
 
 > 🎁 **【再掲】当ブログ読者様限定 880円割引リンク**
 > 購入を検討される方は、こちらの専用リンクからどうぞ。
-> 👉 [WonderFox HD Video Converter Factory Pro 880円割引リンク](http://bit.ly/4aHzZ33)
+> 👉 {{< pr-link "WonderFox HD Video Converter Factory Pro 880円割引リンク" "http://bit.ly/4aHzZ33" >}}
 
 
 
-> **公式サイト：** [WonderFox HD Video Converter Factory Pro](https://www.videoconverterfactory.com/jp/hd-video-converter/)
+> **公式サイト：** {{< pr-link "WonderFox HD Video Converter Factory Pro" "https://www.videoconverterfactory.com/jp/hd-video-converter/" >}}
 
-https://www.videoconverterfactory.com/jp/hd-video-converter/
+{{< pr-link "https://www.videoconverterfactory.com/jp/hd-video-converter/" >}}
 
 
 皆さんは動画周りの作業、どんなツールを使っていますか？おすすめがあればぜひ教えてください。

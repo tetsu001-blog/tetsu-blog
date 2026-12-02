@@ -119,10 +119,8 @@ export default {
 function shouldNoindex(pathname) {
   const normalizedPath = pathname.endsWith('/') ? pathname : `${pathname}/`;
   const noindexPaths = new Set([
-    '/about/',
     '/contact/',
     '/thanks/',
-    '/privacy/',
     '/swap/',
     '/trade/',
   ]);

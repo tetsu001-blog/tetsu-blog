@@ -1,0 +1,8 @@
+{{- if eq (len .Params) 1 -}}
+{{- $url := .Get 0 -}}
+<p><a href="{{ $url | safeURL }}" target="_blank" rel="sponsored nofollow noopener noreferrer">{{ $url }}</a></p>
+{{- else -}}
+{{- $text := .Get 0 -}}
+{{- $url := .Get 1 -}}
+<a href="{{ $url | safeURL }}" target="_blank" rel="sponsored nofollow noopener noreferrer">{{ $text }}</a>
+{{- end -}}

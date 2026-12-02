@@ -18,7 +18,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ with .Summary }}{{ . | plainify | truncate 160 }}{{ else }}{{ .Site.Params.description }}{{ end }}{{ end }}">
     {{/* タグ・カテゴリページと一部固定ページはインデックスさせない（記事一覧セクションはクローラー導線のため許可） */}}
-    {{ $noindexSlugs := slice "about" "contact" "thanks" "privacy" "swap" "trade" }}
+    {{ $noindexSlugs := slice "contact" "thanks" "swap" "trade" }}
     {{ if or (eq .Kind "taxonomy") (eq .Kind "term") (in $noindexSlugs .Slug) }}
     <meta name="robots" content="noindex, follow">
     {{ end }}
@@ -616,7 +616,12 @@
                         card.className = 'blog-card';
                         card.href = url;
                         card.target = '_blank';
-                        card.rel = 'noopener noreferrer';
+                        var existingRel = (link.getAttribute('rel') || '').trim();
+                        var relTokens = existingRel ? existingRel.split(/\s+/) : [];
+                        ['noopener', 'noreferrer'].forEach(function (token) {
+                            if (relTokens.indexOf(token) === -1) relTokens.push(token);
+                        });
+                        card.rel = relTokens.join(' ');
 
                         var thumbHtml = image
                             ? '<div class="blog-card-thumbnail" style="background-image: url(\'' + image + '\')"></div>'
